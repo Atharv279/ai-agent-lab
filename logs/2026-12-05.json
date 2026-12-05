@@ -1,123 +1,200 @@
 {
-  "timestamp": "2026-12-05T02:31:19.629638+00:00",
-  "run_id": "fe637f9f82",
+  "timestamp": "2026-12-05T10:54:18.506830+00:00",
+  "run_id": "b2becf525e",
   "tasks_processed": 4,
   "results": [
     {
-      "task": "Create a data migration script for schema v2",
+      "task": "Build a CLI tool for log analysis",
       "pipeline": [
         {
           "agent": "planner",
           "role": "Decomposes tasks into subtasks",
           "temperature": 0.3,
-          "latency_seconds": 0.963,
+          "latency_seconds": 0.958,
           "tokens": {
-            "input": 289,
-            "output": 621,
-            "total": 910
+            "input": 62,
+            "output": 562,
+            "total": 624
           },
-          "quality_score": 0.903,
+          "quality_score": 0.649,
           "status": "success"
         },
         {
           "agent": "researcher",
           "role": "Gathers information from knowledge base",
           "temperature": 0.5,
-          "latency_seconds": 1.462,
+          "latency_seconds": 2.148,
           "tokens": {
-            "input": 409,
-            "output": 142,
-            "total": 551
+            "input": 63,
+            "output": 208,
+            "total": 271
           },
-          "quality_score": 0.924,
+          "quality_score": 0.611,
           "status": "success"
         },
         {
           "agent": "coder",
           "role": "Generates code solutions",
           "temperature": 0.2,
-          "latency_seconds": 1.581,
+          "latency_seconds": 1.77,
           "tokens": {
-            "input": 136,
-            "output": 354,
-            "total": 490
+            "input": 58,
+            "output": 767,
+            "total": 825
           },
-          "quality_score": 0.835,
+          "quality_score": 0.85,
           "status": "success"
         },
         {
           "agent": "reviewer",
           "role": "Reviews and critiques outputs",
           "temperature": 0.4,
-          "latency_seconds": 0.478,
+          "latency_seconds": 0.176,
           "tokens": {
-            "input": 365,
-            "output": 514,
-            "total": 879
+            "input": 405,
+            "output": 481,
+            "total": 886
           },
-          "quality_score": 0.781,
+          "quality_score": 0.829,
           "status": "success"
         },
         {
           "agent": "synthesizer",
           "role": "Combines agent outputs into final answer",
           "temperature": 0.3,
-          "latency_seconds": 1.919,
+          "latency_seconds": 1.714,
           "tokens": {
-            "input": 186,
-            "output": 184,
-            "total": 370
+            "input": 230,
+            "output": 304,
+            "total": 534
           },
-          "quality_score": 0.652,
+          "quality_score": 0.925,
           "status": "success"
         }
       ],
       "metrics": {
-        "total_latency": 6.403,
-        "total_tokens": 3200,
-        "avg_quality": 0.819,
+        "total_latency": 6.766,
+        "total_tokens": 3140,
+        "avg_quality": 0.773,
         "agents_used": 5,
         "retries_needed": 0
       }
     },
     {
-      "task": "Write integration tests for payment processing module",
+      "task": "Implement rate limiting middleware",
       "pipeline": [
         {
           "agent": "planner",
           "role": "Decomposes tasks into subtasks",
           "temperature": 0.3,
-          "latency_seconds": 0.211,
+          "latency_seconds": 0.686,
           "tokens": {
-            "input": 135,
-            "output": 611,
-            "total": 746
+            "input": 223,
+            "output": 592,
+            "total": 815
           },
-          "quality_score": 0.633,
+          "quality_score": 0.932,
           "status": "success"
         },
         {
           "agent": "researcher",
           "role": "Gathers information from knowledge base",
           "temperature": 0.5,
-          "latency_seconds": 1.495,
+          "latency_seconds": 1.766,
           "tokens": {
-            "input": 293,
-            "output": 416,
-            "total": 709
+            "input": 106,
+            "output": 654,
+            "total": 760
           },
-          "quality_score": 0.86,
+          "quality_score": 0.669,
           "status": "success"
         },
         {
           "agent": "coder",
           "role": "Generates code solutions",
           "temperature": 0.2,
-          "latency_seconds": 0.801,
+          "latency_seconds": 1.365,
           "tokens": {
-            "input": 457,
-            "output": 125,
-            "total": 582
+            "input": 139,
+            "output": 467,
+            "total": 606
+          },
+          "quality_score": 0.612,
+          "status": "success"
+        },
+        {
+          "agent": "reviewer",
+          "role": "Reviews and critiques outputs",
+          "temperature": 0.4,
+          "latency_seconds": 0.926,
+          "tokens": {
+            "input": 358,
+            "output": 168,
+            "total": 526
+          },
+          "quality_score": 0.598,
+          "status": "needs_retry"
+        },
+        {
+          "agent": "synthesizer",
+          "role": "Combines agent outputs into final answer",
+          "temperature": 0.3,
+          "latency_seconds": 1.849,
+          "tokens": {
+            "input": 307,
+            "output": 606,
+            "total": 913
+          },
+          "quality_score": 0.568,
+          "status": "needs_retry"
+        }
+      ],
+      "metrics": {
+        "total_latency": 6.592,
+        "total_tokens": 3620,
+        "avg_quality": 0.676,
+        "agents_used": 5,
+        "retries_needed": 2
+      }
+    },
+    {
+      "task": "Design a caching strategy for high-traffic endpoints",
+      "pipeline": [
+        {
+          "agent": "planner",
+          "role": "Decomposes tasks into subtasks",
+          "temperature": 0.3,
+          "latency_seconds": 0.54,
+          "tokens": {
+            "input": 264,
+            "output": 252,
+            "total": 516
+          },
+          "quality_score": 0.715,
+          "status": "success"
+        },
+        {
+          "agent": "researcher",
+          "role": "Gathers information from knowledge base",
+          "temperature": 0.5,
+          "latency_seconds": 0.632,
+          "tokens": {
+            "input": 51,
+            "output": 463,
+            "total": 514
+          },
+          "quality_score": 0.71,
+          "status": "success"
+        },
+        {
+          "agent": "coder",
+          "role": "Generates code solutions",
+          "temperature": 0.2,
+          "latency_seconds": 0.256,
+          "tokens": {
+            "input": 425,
+            "output": 356,
+            "total": 781
           },
           "quality_score": 0.957,
           "status": "success"
@@ -126,33 +203,33 @@
           "agent": "reviewer",
           "role": "Reviews and critiques outputs",
           "temperature": 0.4,
-          "latency_seconds": 1.561,
+          "latency_seconds": 0.893,
           "tokens": {
-            "input": 114,
-            "output": 552,
-            "total": 666
+            "input": 298,
+            "output": 437,
+            "total": 735
           },
-          "quality_score": 0.512,
+          "quality_score": 0.559,
           "status": "needs_retry"
         },
         {
           "agent": "synthesizer",
           "role": "Combines agent outputs into final answer",
           "temperature": 0.3,
-          "latency_seconds": 1.019,
+          "latency_seconds": 2.149,
           "tokens": {
-            "input": 131,
-            "output": 250,
-            "total": 381
+            "input": 90,
+            "output": 700,
+            "total": 790
           },
-          "quality_score": 0.782,
+          "quality_score": 0.823,
           "status": "success"
         }
       ],
       "metrics": {
-        "total_latency": 5.087,
-        "total_tokens": 3084,
-        "avg_quality": 0.749,
+        "total_latency": 4.47,
+        "total_tokens": 3336,
+        "avg_quality": 0.753,
         "agents_used": 5,
         "retries_needed": 1
       }
@@ -164,176 +241,99 @@
           "agent": "planner",
           "role": "Decomposes tasks into subtasks",
           "temperature": 0.3,
-          "latency_seconds": 2.374,
+          "latency_seconds": 1.848,
           "tokens": {
-            "input": 207,
-            "output": 600,
-            "total": 807
+            "input": 448,
+            "output": 360,
+            "total": 808
           },
-          "quality_score": 0.706,
+          "quality_score": 0.905,
           "status": "success"
         },
         {
           "agent": "researcher",
           "role": "Gathers information from knowledge base",
           "temperature": 0.5,
-          "latency_seconds": 2.159,
+          "latency_seconds": 1.826,
           "tokens": {
-            "input": 289,
-            "output": 686,
-            "total": 975
+            "input": 474,
+            "output": 676,
+            "total": 1150
           },
-          "quality_score": 0.591,
-          "status": "needs_retry"
+          "quality_score": 0.947,
+          "status": "success"
         },
         {
           "agent": "coder",
           "role": "Generates code solutions",
           "temperature": 0.2,
-          "latency_seconds": 0.481,
+          "latency_seconds": 0.633,
           "tokens": {
-            "input": 440,
-            "output": 613,
-            "total": 1053
+            "input": 113,
+            "output": 488,
+            "total": 601
           },
-          "quality_score": 0.992,
+          "quality_score": 0.986,
           "status": "success"
         },
         {
           "agent": "reviewer",
           "role": "Reviews and critiques outputs",
           "temperature": 0.4,
-          "latency_seconds": 2.073,
+          "latency_seconds": 2.087,
           "tokens": {
-            "input": 135,
-            "output": 695,
-            "total": 830
+            "input": 331,
+            "output": 736,
+            "total": 1067
           },
-          "quality_score": 0.68,
+          "quality_score": 0.941,
           "status": "success"
         },
         {
           "agent": "synthesizer",
           "role": "Combines agent outputs into final answer",
           "temperature": 0.3,
-          "latency_seconds": 1.187,
+          "latency_seconds": 1.133,
           "tokens": {
-            "input": 131,
-            "output": 469,
-            "total": 600
+            "input": 315,
+            "output": 482,
+            "total": 797
           },
-          "quality_score": 0.694,
+          "quality_score": 0.776,
           "status": "success"
         }
       ],
       "metrics": {
-        "total_latency": 8.274,
-        "total_tokens": 4265,
-        "avg_quality": 0.733,
+        "total_latency": 7.527,
+        "total_tokens": 4423,
+        "avg_quality": 0.911,
         "agents_used": 5,
-        "retries_needed": 1
-      }
-    },
-    {
-      "task": "Build a CLI tool for log analysis",
-      "pipeline": [
-        {
-          "agent": "planner",
-          "role": "Decomposes tasks into subtasks",
-          "temperature": 0.3,
-          "latency_seconds": 0.345,
-          "tokens": {
-            "input": 77,
-            "output": 750,
-            "total": 827
-          },
-          "quality_score": 0.993,
-          "status": "success"
-        },
-        {
-          "agent": "researcher",
-          "role": "Gathers information from knowledge base",
-          "temperature": 0.5,
-          "latency_seconds": 1.976,
-          "tokens": {
-            "input": 268,
-            "output": 181,
-            "total": 449
-          },
-          "quality_score": 0.54,
-          "status": "needs_retry"
-        },
-        {
-          "agent": "coder",
-          "role": "Generates code solutions",
-          "temperature": 0.2,
-          "latency_seconds": 0.695,
-          "tokens": {
-            "input": 237,
-            "output": 253,
-            "total": 490
-          },
-          "quality_score": 0.536,
-          "status": "needs_retry"
-        },
-        {
-          "agent": "reviewer",
-          "role": "Reviews and critiques outputs",
-          "temperature": 0.4,
-          "latency_seconds": 0.116,
-          "tokens": {
-            "input": 117,
-            "output": 511,
-            "total": 628
-          },
-          "quality_score": 0.703,
-          "status": "success"
-        },
-        {
-          "agent": "synthesizer",
-          "role": "Combines agent outputs into final answer",
-          "temperature": 0.3,
-          "latency_seconds": 0.153,
-          "tokens": {
-            "input": 261,
-            "output": 539,
-            "total": 800
-          },
-          "quality_score": 0.702,
-          "status": "success"
-        }
-      ],
-      "metrics": {
-        "total_latency": 3.285,
-        "total_tokens": 3194,
-        "avg_quality": 0.695,
-        "agents_used": 5,
-        "retries_needed": 2
+        "retries_needed": 0
       }
     }
   ],
   "aggregate": {
-    "avg_latency": 5.762,
-    "total_tokens": 13743,
-    "avg_quality": 0.749
+    "avg_latency": 6.339,
+    "total_tokens": 14519,
+    "avg_quality": 0.778
   },
   "delta": {
     "status": "compared",
     "deltas": {
       "avg_latency": {
-        "today": 5.762,
+        "today": 6.339,
         "yesterday": 5.247,
-        "change_pct": 9.8
+        "change_pct": 20.8
       },
       "total_tokens": {
-        "today": 13743,
+        "today": 14519,
         "yesterday": 14218,
-        "change_pct": -3.3
+        "change_pct": 2.1
       },
       "avg_quality": {
-        "today": 0.749,
+        "today": 0.778,
         "yesterday": 0.689,
-        "change_pct": 8.7
+        "change_pct": 12.9
       }
     }
   }
